@@ -36,7 +36,7 @@
 ## 🚀 Quick Start
 
 ```bash
-npx skill add arthur-vr/smiley-cat-skills
+npx skills add arthur-vr/smiley-cat-skills
 ```
 
 That's it — any compatible agent runtime will auto-detect `AGENTS.md` and register anything under `skills/`.
