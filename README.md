@@ -62,13 +62,15 @@ Use it commercially or personally — credit appreciated.
 
 ---
 
-## ☕ Support
+## 🛍️ Support
 
-If this saved you some time, consider buying me a coffee!
+If this saved you some time, please support the work by picking up something from my BOOTH shop:
 
-<a href="https://www.buymeacoffee.com/arthurer">
-  <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
+<a href="https://arthur484.booth.pm/items/4351397">
+  <img src="https://img.shields.io/badge/Support_on_BOOTH-FC4E6F?style=for-the-badge&logo=pixiv&logoColor=white" alt="Support on BOOTH" />
 </a>
+
+👉 <https://arthur484.booth.pm/items/4351397>
 
 ---
 
