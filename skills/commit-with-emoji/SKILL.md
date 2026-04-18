@@ -1,6 +1,6 @@
 ---
 name: commit-with-emoji
-description: Split the current working-tree diff into fine-grained, single-concern commits with messages in the form `<emoji> <type>(<scope>)?: <title>`. Every message combines a gitmoji-style emoji with a Conventional-Commits type prefix (feat, fix, docs, refactor, etc), in English. Use when the user asks to commit changes with emoji, commit in gitmoji style, split a big diff into small commits, or asks for "emoji commits".
+description: 'Split the current working-tree diff into fine-grained, single-concern commits with messages in the form `<emoji> <type>(<scope>)?: <title>`. Every message combines a gitmoji-style emoji with a Conventional-Commits type prefix (feat, fix, docs, refactor, etc), in English. Use when the user asks to commit changes with emoji, commit in gitmoji style, split a big diff into small commits, or asks for "emoji commits".'
 author: arthur-vr
 ---
 
